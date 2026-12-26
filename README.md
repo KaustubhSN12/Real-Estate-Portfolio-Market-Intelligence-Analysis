@@ -640,7 +640,8 @@ The project includes management-oriented dashboard views covering:
 ```markdown
 ![Real Estate Portfolio Delay Intelligence Dashboard]([Real Estate Portfolio & Market Intelligence.jpeg](https://github.com/KaustubhSN12/Real-Estate-Portfolio-Market-Intelligence-Analysis/blob/main/REAL%20ESTATE%20PORTFOLIO%20DELAY%20INTELLIGENCE%20DASHBOARD.jpeg))
 
-![Real Estate Portfolio Market Intelligence Dashboard]([REAL ESTATE PORTFOLIO DELAY INTELLIGENCE DASHBOARD.jpeg](https://github.com/KaustubhSN12/Real-Estate-Portfolio-Market-Intelligence-Analysis/blob/main/REAL%20ESTATE%20PORTFOLIO%20DELAY%20INTELLIGENCE%20DASHBOARD.jpeg))
+![Real Estate Portfolio Market Intelligence Dashboard](https://raw.githubusercontent.com/KaustubhSN12/Real-Estate-Portfolio-Market-Intelligence-Analysis/main/REAL%20ESTATE%20PORTFOLIO%20DELAY%20INTELLIGENCE%20DASHBOARD.jpeg)
+
 ```
 
 *(Include these images only if the corresponding files exist in the repository.)*
