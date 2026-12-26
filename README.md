@@ -374,7 +374,7 @@ Reported dashboard results:
 
 | KPI                         |   Result |
 | ---------------------------- | -------: |
-| Total Projects                |   5,127 |
+| Total Projects                |   5,126 |
 | Delayed Projects               |   4,291 |
 | Overall Delay Rate             |   83.7% |
 | Severe Delay Projects          |   3,557 |
@@ -399,7 +399,7 @@ Reported dashboard results:
 | No Delay / On Track      |      835 |            16.3% |
 | **Total**                |    5,126 |           100.0% |
 
-> **Data Reconciliation Note:** The delay-severity table contains 5,126 projects compared with the headline portfolio total of 5,127 projects. One project therefore requires reconciliation before the dashboard is treated as a fully reconciled management report.
+> **Data Reconciliation Note:** The delay-severity table contains 5,126 projects compared with the headline portfolio total of 5,126 projects. One project therefore requires reconciliation before the dashboard is treated as a fully reconciled management report.
 
 ---
 
@@ -408,7 +408,7 @@ Reported dashboard results:
 ```text
 4,291 delayed projects
 ---------------------- × 100  =  83.7%
-5,127 total projects
+5,126 total projects
 ```
 
 The dashboard reports an overall portfolio delay rate of **83.7%**. This figure does not, by itself, explain *why* projects are delayed.
@@ -477,7 +477,7 @@ These are dashboard benchmarks/reference thresholds and should not be presented 
 ## Key Business Insights
 
 **Insight 1: Portfolio-Level Schedule Risk**
-The dashboard reports 4,291 delayed projects out of 5,127 projects, resulting in an 83.7% reported delay rate.
+The dashboard reports 4,291 delayed projects out of 5,126 projects, resulting in an 83.7% reported delay rate.
 
 **Insight 2: Severe Delay Exposure**
 3,557 projects are classified as Severe Delay in the displayed delay-severity analysis.
