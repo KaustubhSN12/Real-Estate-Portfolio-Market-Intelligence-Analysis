@@ -641,10 +641,6 @@ The project includes management-oriented dashboard views covering:
 
 ![Market Intelligence Dashboard](Real%20Estate%20Portfolio%20%26%20Market%20Intelligence.jpeg)
 
-![Real Estate Portfolio Market Intelligence Dashboard](https://raw.githubusercontent.com/KaustubhSN12/Real-Estate-Portfolio-Market-Intelligence-Analysis/main/REAL%20ESTATE%20PORTFOLIO%20DELAY%20INTELLIGENCE%20DASHBOARD.jpeg)
-
-
-*(Include these images only if the corresponding files exist in the repository.)*
 
 ---
 
