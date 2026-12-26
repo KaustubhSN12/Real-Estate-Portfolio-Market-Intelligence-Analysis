@@ -846,7 +846,7 @@ M.Sc. Data Science | Data Analyst | Business Analyst | BI & Analytics
 **Profiles**
 
 - GitHub: [https://github.com/KaustubhSN12](https://github.com/KaustubhSN12)
-- LinkedIn: [https://www.linkedin.com/in/kaustubh-narayankar-6651a924/](https://www.linkedin.com/in/kaustubh-narayankar-6651a924/)
+- LinkedIn: [https://www.linkedin.com/in/kaustubh-narayankar-6651a924/](https://www.linkedin.com/in/kaustubh-narayankar-6651a9249/)
 - Portfolio: [https://kaustubhsn12.github.io/Kaustubh_Portfolio/](https://kaustubhsn12.github.io/Kaustubh_Portfolio/)
 
 ---
