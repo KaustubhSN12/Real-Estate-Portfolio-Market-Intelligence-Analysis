@@ -98,7 +98,7 @@ The core objective of this project is **not** simply to create charts or pivot t
 
 ---
 
-## Business Questions asked and solved
+## Business Questions
 
 ### 1. Project Performance
 
