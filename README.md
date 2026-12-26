@@ -637,10 +637,9 @@ The project includes management-oriented dashboard views covering:
 - Cases per 1,000 Apartments
 - Promoter Concentration
 
-```markdown
-![Real Estate Portfolio Delay Intelligence Dashboard]([Real Estate Portfolio & Market Intelligence.jpeg](https://github.com/KaustubhSN12/Real-Estate-Portfolio-Market-Intelligence-Analysis/blob/main/REAL%20ESTATE%20PORTFOLIO%20DELAY%20INTELLIGENCE%20DASHBOARD.jpeg))
+![Delay Intelligence Dashboard](REAL%20ESTATE%20PORTFOLIO%20DELAY%20INTELLIGENCE%20DASHBOARD.jpeg)
 
-```
+![Market Intelligence Dashboard](Real%20Estate%20Portfolio%20%26%20Market%20Intelligence.jpeg)
 
 ![Real Estate Portfolio Market Intelligence Dashboard](https://raw.githubusercontent.com/KaustubhSN12/Real-Estate-Portfolio-Market-Intelligence-Analysis/main/REAL%20ESTATE%20PORTFOLIO%20DELAY%20INTELLIGENCE%20DASHBOARD.jpeg)
 
